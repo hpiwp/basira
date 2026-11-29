@@ -45,4 +45,5 @@ app.*.map.json
 /android/app/release
 
 # مفاتيح API المحلية — لا ترفعها
-lib/secrets.dart
+
+build_with_keys.bat
